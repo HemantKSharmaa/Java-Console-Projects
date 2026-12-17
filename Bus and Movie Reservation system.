@@ -1,0 +1,61 @@
+//Bus / Movie Seat Reservation System
+//What it does: Models rows and columns of seats in a 2D array (0 for available, 1 for booked), displays a visual seat map, books single or adjacent seats, and cancels bookings.
+//Core concepts practiced: 2D array indexing, contiguous-slot search logic, and state transitions.
+
+
+package BUS_MOVIE_RESERVATION;
+
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+        
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Please enter you name to book: ");
+        String name = sc.nextLine();
+        System.out.println();
+
+        System.out.print("Please enter your mobile number: ");
+        long phoneNumber = sc.nextLong();
+        System.out.println();
+
+        System.out.println("Hey "+name+", Welcome to Bus and Movie reservation system: ");
+        System.out.println("Explore the Menu: ");
+        System.out.println();
+
+        menu();
+
+    }
+
+    static void menu(){
+
+        Scanner sc = new Scanner(System.in);
+        System.out.println("1. Bus Reservation.");
+        System.out.println("2. Movie Reservation.");
+        System.out.println();
+
+        System.out.print("Please make you choice: ");
+        int option = sc.nextInt();
+
+        switch(option){
+            case 1:
+                Bus();
+                break;
+            
+            case 2:
+                Movie();
+                break;
+
+            default:
+                break;
+        }
+    }
+
+    static void Bus(){
+        
+    }
+
+    static void Movie(){
+
+    }
+}
