@@ -149,6 +149,7 @@ public class Main {
     }
 
     static void Exit(){
-
+        System.out.println();
+        System.out.println("Thank you for using the ATM. Goodbye!");
     }
 }
